@@ -1,0 +1,22 @@
+{
+  "name": "three-min",
+  "version": "1.0.0",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --loader:.glsl=text --outfile=public/bundle.js --minify",
+    "watch": "esbuild src/main.ts --bundle --loader:.glsl=text --outfile=public/bundle.js --sourcemap --watch"
+  },
+  "dependencies": {
+    "postprocessing": "^6.37.8",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.180.0",
+    "esbuild": "^0.25.10",
+    "typescript": "^5.9.2"
+  }
+}
